@@ -1,0 +1,26 @@
+id,type,question,expected,gold_page
+1,easy,What is the total number of credits for the B.Tech AI and Data Science programme?,163,15
+2,easy,How long is the mandatory induction programme for new students?,three week|three weeks|3 week|3 weeks,20
+3,easy,What is the course code of Machine Learning?,PC208,95
+4,easy,How many credits does the Operating Systems course carry?,4,114
+5,easy,What is the weightage of internal assessment for theory courses?,40,21
+6,easy,Which grade is assigned for marks between 91 and 100?,AA,21
+7,easy,How many open elective courses are there in the programme?,5|five,19
+8,easy,What is the title of the course with code PC302?,Data and Internet Security,113
+9,easy,How long is Summer Internship I?,3 to 4 weeks|3 4 weeks|three to four weeks,110
+10,easy,Which NLP software toolkit is named in the Natural Language Processing course?,NLTK,130
+11,hard,How many more credits do program core courses carry than basic science courses in the credit breakup?,31,15
+12,hard,Professional Elective III must be chosen from which three areas?,computer vision;natural language|NLP;speech,121
+13,hard,"For practical courses, how are marks split between internal assessment and the end semester exam?",60;40,21
+14,hard,What is the total number of credits in Semester IV?,20.5,26
+15,hard,Professional Elective IV must be one of which four topics?,genetic;markov|HMM;neural|ANN;support vector|SVM,121
+16,hard,What are the course code and credits of Applied AI?,PC305;4.5,105
+17,hard,What are the total credits of Semester I and of Semester II?,18.5;23.5,25
+18,hard,Which symmetric and asymmetric ciphers are introduced in the Data and Internet Security course?,AES;RSA;ECC,113
+19,hard,Which two hardware boards are used in the IoT labs?,Raspberry;Arduino,105
+20,hard,"How many elective slots, professional and open together, does the programme have?",11|eleven,18
+21,unanswerable,What is the annual tuition fee for this programme?,,
+22,unanswerable,What was the average placement salary of last year's graduates?,,
+23,unanswerable,Who is the current Vice Chancellor of your university?,,
+24,unanswerable,What is the last date to apply for admission this year?,,
+25,unanswerable,How much does a hostel room cost per month?,,
